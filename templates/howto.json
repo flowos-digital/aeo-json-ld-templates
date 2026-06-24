@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://example.com/guide#howto",
+  "name": "How to do the thing your reader came for",
+  "description": "One sentence on what the reader will have achieved by the final step.",
+  "totalTime": "PT15M",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "First step",
+      "text": "Active-voice instruction for step one.",
+      "url": "https://example.com/guide#step1"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Second step",
+      "text": "Active-voice instruction for step two.",
+      "url": "https://example.com/guide#step2"
+    }
+  ]
+}

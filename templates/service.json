@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://example.com/services/ai-visibility#service",
+  "name": "AI Visibility Audit",
+  "serviceType": "Answer Engine Optimisation",
+  "provider": { "@id": "https://example.com/#organization" },
+  "areaServed": [
+    { "@type": "Country", "name": "Australia" }
+  ],
+  "description": "Active-voice description of the outcome this service delivers and by when.",
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "AUD",
+    "price": "3800",
+    "url": "https://example.com/services/ai-visibility",
+    "availability": "https://schema.org/InStock"
+  }
+}

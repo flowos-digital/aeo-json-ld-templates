@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://example.com/page#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Phrase the question exactly as a user would ask an AI engine?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A direct, self-contained answer in 1-3 sentences. It must map 1:1 to text visible on the page so an AI engine can extract it as a passage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Second natural-language question a real user would type?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Another answer-first response. Lead with the answer; keep methodology and sales copy out of it."
+      }
+    }
+  ]
+}
